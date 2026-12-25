@@ -1,0 +1,6 @@
+{
+  "name": "The Last Wish",
+  "description": "An editorial personal story exploring ancient spiritual symbolism, a forgotten biblical clue, and a 7-minute nightly audio routine for South Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
