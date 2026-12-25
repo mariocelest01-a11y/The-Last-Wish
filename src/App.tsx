@@ -74,16 +74,13 @@ export default function App() {
               />
             </div>
 
-            <div className="mx-auto mt-8 flex flex-col items-center gap-4">
+            <div className="mx-auto mt-8 flex flex-col items-center">
               <a
                 href="#story"
                 className="inline-flex min-h-[48px] items-center justify-center bg-[#1F6F4A] px-8 py-3 font-display text-[14px] font-semibold uppercase tracking-[0.14em] text-white shadow-[0_10px_24px_-10px_rgba(31,111,74,0.45)] transition-all duration-200 hover:bg-[#185A3B] active:bg-[#12472E] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2B8A5C] focus-visible:ring-offset-2 whitespace-nowrap shrink-0"
               >
                 Begin Reading The Letter
               </a>
-              <p className="max-w-[600px] text-[13px] italic leading-relaxed text-[#6B6156]">
-                {HERO_CONTENT.narrativeNotice}
-              </p>
             </div>
           </div>
         </section>

@@ -40,8 +40,6 @@ export const HERO_CONTENT = {
   subtitle:
     'Read This Personal Story About An Ancient Spiritual Mystery, A Forgotten Biblical Clue And A 7-Minute Nightly Audio Experience.',
   caption: 'Fig. I — Aged leather-bound scripture and archival manuscripts photographed by candlelight.',
-  narrativeNotice:
-    'Editor’s note: The story of Daniel Mokoena and Father Joseph below is a fictionalised narrative written to explore timeless spiritual symbolism, contemplative traditions and evening reflection.',
 };
 
 export const OPENING_PARAGRAPHS = [
